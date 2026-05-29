@@ -1,0 +1,25 @@
+# Backend
+backend/target/
+backend/data/
+backend/.mvn/wrapper/apache-maven-*/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Generated static resources
+backend/src/main/resources/static/
+
+# Tools & Maven
+tools/
+maven/
+repo/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
